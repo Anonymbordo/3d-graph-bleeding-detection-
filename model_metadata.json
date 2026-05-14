@@ -1,0 +1,106 @@
+{
+  "best_architecture": "gat",
+  "best_extravasation_auc": 0.65,
+  "feature_mean": [
+    160059.828125,
+    151.31329345703125,
+    157.94393920898438,
+    -339.2593994140625,
+    797.2213134765625,
+    263.36029052734375,
+    279.1300964355469,
+    124.80754852294922,
+    0.6602718830108643
+  ],
+  "feature_std": [
+    396931.15625,
+    310.30029296875,
+    119.47926330566406,
+    369.8795166015625,
+    515.5775756835938,
+    88.50163269042969,
+    60.174076080322266,
+    131.67428588867188,
+    0.3645147383213043
+  ],
+  "target_cols": [
+    "extravasation_injury",
+    "bowel_injury",
+    "kidney_low",
+    "kidney_high",
+    "liver_low",
+    "liver_high",
+    "spleen_low",
+    "spleen_high",
+    "any_injury"
+  ],
+  "feature_cols": [
+    "voxel_count",
+    "hu_mean",
+    "hu_std",
+    "hu_min",
+    "hu_max",
+    "centroid_0",
+    "centroid_1",
+    "centroid_2",
+    "hyperdense_ratio"
+  ],
+  "comparison_table": [
+    {
+      "Label": "extravasation_injury",
+      "GCN": "0.300",
+      "GAT": "0.650",
+      "SAGE": "0.550"
+    },
+    {
+      "Label": "bowel_injury",
+      "GCN": "0.375",
+      "GAT": "0.125",
+      "SAGE": "0.250"
+    },
+    {
+      "Label": "kidney_low",
+      "GCN": "0.667",
+      "GAT": "0.667",
+      "SAGE": "0.667"
+    },
+    {
+      "Label": "kidney_high",
+      "GCN": "N/A",
+      "GAT": "N/A",
+      "SAGE": "N/A"
+    },
+    {
+      "Label": "liver_low",
+      "GCN": "0.250",
+      "GAT": "0.500",
+      "SAGE": "0.125"
+    },
+    {
+      "Label": "liver_high",
+      "GCN": "0.611",
+      "GAT": "0.556",
+      "SAGE": "0.444"
+    },
+    {
+      "Label": "spleen_low",
+      "GCN": "N/A",
+      "GAT": "N/A",
+      "SAGE": "N/A"
+    },
+    {
+      "Label": "spleen_high",
+      "GCN": "0.500",
+      "GAT": "0.444",
+      "SAGE": "0.500"
+    },
+    {
+      "Label": "any_injury",
+      "GCN": "N/A",
+      "GAT": "N/A",
+      "SAGE": "N/A"
+    }
+  ],
+  "n_train": 36,
+  "n_val": 9
+}

@@ -1,0 +1,14 @@
+{
+  "extravasation_injury": 0,
+  "bowel_injury": 0,
+  "kidney_low": 0,
+  "kidney_high": 0,
+  "liver_low": 0,
+  "liver_high": 0,
+  "spleen_low": 0,
+  "spleen_high": 0,
+  "any_injury": 0,
+  "patient_id": 10005,
+  "series_id": 18667,
+  "selection_reason": "healthy_control"
+}
